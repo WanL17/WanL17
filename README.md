@@ -1,13 +1,5 @@
 <h1 align=center>WanL17</h1>
 
-<p align="center">
-    <a href="https://github.com/DenverCoder1/readme-typing-svg">
-        <img
-            src="https://readme-typing-svg.demolab.com/?lines=EPITECH%20Student&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22"
-        />
-    </a>
-</p>
-
 Hi my name is Alexis, im a student at `Epitech`and here is my Github Profile don't forget to check and star my repositories.
 
 ## Languages and Tools
