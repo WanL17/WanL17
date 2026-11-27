@@ -1,5 +1,3 @@
-<h1 align=center>WanL17</h1>
-
 Hi my name is Alexis, im a student at `Epitech`and here is my Github Profile don't forget to check and star my repositories.
 
 ## Languages and Tools
